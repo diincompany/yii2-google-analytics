@@ -1,0 +1,23 @@
+{
+  "name": "diincompany/yii2-google-analytics",
+  "description": "Yii2 widget for Google Analytics 4 (GA4) with e-commerce event tracking support",
+  "type": "yii2-extension",
+  "license": "MIT",
+  "keywords": [
+    "yii2",
+    "widget",
+    "google-analytics",
+    "ga4",
+    "ecommerce",
+    "analytics"
+  ],
+  "require": {
+    "php": ">=7.4",
+    "yiisoft/yii2": "~2.0.45"
+  },
+  "autoload": {
+    "psr-4": {
+      "diincompany\\yii2googleanalytics\\": "src/"
+    }
+  }
+}
